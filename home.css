@@ -1,0 +1,422 @@
+ body{
+    margin: 0;
+    background-color:white;
+     }
+ .nav1{
+    position: fixed;
+    background-color: white;
+    width: 100%;
+    height: 50px;
+    border-width: 1px;
+    border-style: solid;
+    border-color: rgb(180, 180, 180);
+    font-size: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+    z-index: 100;
+
+    
+ }
+ .left{
+    position: absolute;
+    display: flex;
+    flex-direction: row;
+    margin-left: 500px;
+ }
+ .map{
+    width: 18px;
+    position: absolute;
+    margin-top: 10px;
+
+ }
+.set{
+    margin-top: 12px;
+    margin-left: 18px;
+    padding: 6px 7px;
+    background-color: black;
+    color: white;
+    border-radius: 20px;
+    border: none;
+    
+}
+.navbar{
+    position: fixed;
+    background-color: white;
+    margin-top: 52px;
+    height: 9%;
+    width: 100%;
+    z-index: 100;
+}
+.logo{
+    position: absolute;
+    margin-left: 60px;
+}
+.secondleft{
+    position: absolute;
+    display: flex;
+    flex-direction: row;
+    margin-top: 20px;
+}
+.men{
+
+    margin-left: 200px;
+    text-decoration: none;
+    color: black;
+}
+.accounticon{
+    position: absolute;
+    width: 25px;
+    margin-top: 30px;
+    margin-left: 1100px;
+}
+.secondright{
+    position: absolute;
+    display: flex;
+    flex-direction: row;
+    margin-top: -10px;
+    
+}
+.sign{
+    margin-top: 35px;
+    text-decoration: none;
+    margin-left: 1150px;
+    color: black;
+    font-size: 15px;    
+}
+.fa-map-marker{
+    margin-left: 22px;
+    margin-top: 18px;
+    color: red;
+}
+.third{
+    position: absolute;
+    background-color: rgb(37, 35, 35);
+    width: 100%;
+    margin-top: 140px;
+    height: 8%;
+}
+.start{
+    position: absolute;
+    text-decoration: none;
+    color: white;
+    font-size: 15px;
+    margin-top: 20px;
+    margin-left: 500px;
+    font-family:var(--fontFamilyRegular) ;
+    font-weight: 900;
+}
+.order{
+    position: absolute;
+    margin-left: 890px;
+    margin-top: 8px;
+    color: white;
+
+}
+.fourth{
+    position: absolute;
+    margin-top: 250px;
+    display: flex;
+    width: 100%;
+    
+}
+.browse{
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 900;
+    font-size: 30px;
+    color: black;
+    margin-left: 200px;
+    margin-top: 30px;
+}
+.line{
+    margin-top: 50px;
+    margin-left: 100px;
+}
+.comingsoon{
+    position: absolute;
+    margin-top: 350px;
+    margin-left: 200px;
+    width: 600px;
+    height: 550px;
+    background-color: rgba(247, 245, 245);
+}
+.coming{
+    width:600px;
+    height: 450px;
+}
+.offer{
+    position: absolute;
+    background-color: rgba(247, 245, 245);
+    /* background-color: aqua; */
+    margin-top: 350px;
+    margin-left: 830px;
+    width: 250px;
+    height: 250px;
+}
+.of{
+    width: 250px;
+    height: 150px;
+
+}
+.goldburger{
+    position: absolute;
+    margin-top: 350px;
+    margin-left: 1100px;
+    width: 250px;
+    height: 250px;
+    background-color: rgba(247, 245, 245);
+}
+.burger{
+    width:250px;
+    height: 150px;
+}
+.box{
+    position: absolute;
+    margin-top: 650px;
+    margin-left: 830px;
+    width: 250px;
+    height: 250px;
+    background-color: rgba(247, 245, 245);
+}
+.boximg{
+    width: 250px;
+    height: 150px;
+}
+.variety{
+    position: absolute;
+    width: 250px;
+    height: 250px;
+    background-color: rgba(247, 245, 245);
+    margin-top: 650px;
+    margin-left: 1100px;
+}
+.varietyimg{
+    width: 250px;
+    height: 150px;
+}
+.chicken{
+    position: absolute;
+    width: 280px;
+    height: 250px;
+    background-color: rgba(247,245,245);
+    margin-top: 950px;
+    margin-left: 200px;
+}
+.chickenimg{
+    width: 280px;
+    height: 180px;
+}
+.imageofburger{
+    position: absolute;
+    width: 280px;
+    height: 250px;
+    background-color: rgba(247, 245, 245);
+    margin-top: 950px;
+    margin-left: 520px;
+}
+.burgerimg{
+    width: 280px;
+    height: 180px;
+}
+.snaks{
+    position: absolute;
+    width: 250px;
+    height: 250px;
+    background-color: rgba(247, 245, 245);
+    margin-top: 950px;
+    margin-left: 830px;
+}
+.snaksimg{
+    width: 250px;
+    height: 150px;
+}
+.value{
+    position: absolute;
+    width: 250px;
+    height: 250px;
+    background-color: rgba(247, 245, 245);
+    margin-top: 950px;
+    margin-left: 1100px;
+}
+.valueimg{
+    width: 250px;
+    height: 150px;
+}
+.rice{
+    position: absolute;
+    width: 280px;
+    height: 250px;
+    background-color: rgba(247, 245, 245);
+    margin-top: 1230px;
+    margin-left: 200px;
+}
+.riceimg{
+    width: 280px;
+    height: 180px;
+}
+.beverage{
+    position: absolute;
+    width: 280px;
+    height: 250px;
+    background-color: rgba(247, 245, 245);
+    margin-top: 1230px;
+    margin-left: 520px;
+}
+.beverageimg{
+    width: 280px;
+    height: 180px;
+}
+.veg{
+    position: absolute;
+    width: 250px;
+    height: 250px;
+    background-color: rgba(247, 245, 245);
+    margin-top: 1230px;
+    margin-left: 830px;
+}
+.vegimg{
+    width: 250px;
+    height: 180px;
+}
+.finger{
+    position: absolute;
+    width: 250px;
+    height: 250px;
+    background-color: rgba(247, 245, 245);
+    margin-top: 1230px;
+    margin-left: 1100px;
+}
+.fingerimg{
+    width: 230px;
+}
+footer{
+    position: absolute;
+    background-color: rgb(32, 32, 32);
+    width: 100%;
+    height: 80%;
+    margin-top: 1550px;
+}
+.kfcbucketimg{
+    position: absolute;
+    width: 60px;
+    margin-top: 100px;
+    margin-left: 200px;
+}
+.kfccontents{
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-left: 350px;
+    margin-top: 100px;
+}
+.kfc{
+text-decoration: none;
+color: white;
+font-family: Arial, Helvetica, sans-serif;
+font-size: 14px;
+font-weight: 400;
+}
+.kfccontents2{
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-left: 550px;
+    margin-top: 100px;
+}
+.kfc2{
+text-decoration: none;
+color: white;
+font-family: Arial, Helvetica, sans-serif;
+font-size: 14px;
+font-weight: 400;
+}
+.kfccontents3{
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-left: 750px;
+    margin-top: 100px;
+}
+.kfc3{
+text-decoration: none;
+color: white;
+font-family: Arial, Helvetica, sans-serif;
+font-size: 14px;
+font-weight: 400;
+}
+.kfccontents4{
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-left: 950px;
+    margin-top: 100px;
+}
+.kfc4{
+text-decoration: none;
+color: white;
+font-family: Arial, Helvetica, sans-serif;
+font-size: 14px;
+font-weight: 400;
+}
+.fa-map-marker{
+    position: absolute;
+    width: 20px;
+    margin-left: 1100px;
+    margin-top: 100px;
+}
+.findthe{
+    position: absolute;
+    color: white;
+    margin-left: 1123px;
+    margin-top: 100px;
+    font-size: 14px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.googleplay{
+    position: absolute;
+}
+.googleplayicon{
+    position: absolute;
+    width: 150px;
+    margin-top: 100px;
+    margin-left: 1250px;
+}
+.apple{
+    position: absolute;
+}
+.appleicon{
+    position: absolute;
+    width: 150px;
+    margin-top: 180px;
+    margin-left: 1250px;
+}
+.copyright{
+    width: 100%;
+    margin-top: 360px;
+    margin-left: 550px;
+}
+.copy{
+    color: white;
+    font-size: 13px;
+}
+.social1{
+    position: absolute;
+    margin-left: 1250px;
+    width: 35px;
+    margin-top: -40px;
+}
+.social2{
+    position: absolute;
+    margin-left: 1300px;
+    width: 35px;
+    margin-top: -40px;
+}
+.social3{
+    position: absolute;
+    margin-left: 1350px;
+    width: 35px;
+    margin-top: -40px;
+}
